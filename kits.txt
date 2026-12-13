@@ -528,3 +528,78 @@ RE/100 Gundam Mk-III Unit 8|4400
 HG ZII (Travis Kirkland Color)|2860
 MG 1/100 Zeta Gundam Unit 3 P2 Type Red Zeta|7590
 MG 1/100 Zeta Gundam Unit 3 B Type Gray Zeta|7590
+
+# Added Dec 14, 2026 (General retail reissues, Apr–Jun 2027 - revised prices)
+@2027-Q2|regular|2026-12-14
+OT 1/60 Strike Gundam|4950
+OT 1/60 Strike Gundam Striker Weapon System|8800
+OT 1/60 Freedom Gundam|6600
+HG 105 Slaughter Dagger|1650
+HG GINN Type Insurgent|1650
+HG Civilian Astray DSSD Custom|2090
+HG 1.5 (Eyes) Gundam|2420
+HG Gundam AGE-2 Normal|2310
+HG G-Bouncer|2310
+HG Zeydra|1980
+HG Gundam AGE-2 Double Bullet|2310
+HG Gundam AGE-2 Dark Hound|2310
+HG Gundam AGE-3 Orbital|2640
+HG Gundam AGE-FX Burst|2640
+HG Gundam AGE-1 Full Glansa|2420
+HG Earthree Gundam|1870
+SD Valkylander|1760
+HG Core Gundam (Real Type Color) & Marsfour Unit|1870
+HG Gundam Seltsam|2860
+HG Jupitive Gundam|2640
+HG Gundam GP-Rasetsuten|3520
+HG Wodom Pod|2970
+HG Mobile Worker MW-01 Model 01 Late Type (Mash)|2420
+HG GM (Shoulder Cannon / Missile Pod)|2970
+HG Gundam GP01 Zephyranthes (UC)|1650
+HG MS-14Fs Gelgoog Marine Cima Custom (UC)|2090
+HG GM Quel (UC)|1650
+HG Gundam GP02A (MLRS Type) Physalis (UC)|2860
+HG Blue Destiny Unit 2 (UC)|2090
+HG Blue Destiny Unit 1 (UC)|2090
+HG Blue Destiny Unit 3 (UC)|2090
+HG GM Custom (UC)|1760
+HG Extreme Gundam|2200
+HG Mechanics 1/550 RX-78GP03 Dendrobium|2090
+HG Mechanics 1/550 AMX-002 Neue Ziel|1650
+HG Mechanics 1/550 Val Varo|1430
+MG RGM-79N GM Custom|3850
+MG RGM-79Q GM Quel|3850
+MG MS-06F-2 Zaku II F2 Type|3850
+MG RX-78/C.A Casval's Gundam|3850
+MG MS-09RS Char's Rick Dom|5500
+MG Gundam Ver.O.Y.W.0079|4070
+MG MS-06R Black Tri-Stars Zaku Ver.2.0|5500
+MG Mass-Production Gelgoog Ver.2.0|5500
+MG Shin Musha Gundam|6160
+MG Gundam Astray Blue Frame Second Revise|5830
+MG Core Booster Ver.Ka|3080
+MG Gundam AGE-1 Spallow|4400
+MG Gundam Amazing Red Warrior|5830
+MG MS-06F/J Zaku II "ONE YEAR WAR 0079" Setting Color Ver.|3300
+MG MS-09 Dom "ONE YEAR WAR 0079" Setting Color Ver.|4950
+MG MS-14S Gelgoog Char Aznable Custom "ONE YEAR WAR 0079" Setting Color Ver.|3850
+RG RX-78GP01 Gundam GP01 Zephyranthes|3300
+PG PG 1/60 Wing Gundam Zero Custom|18370
+PG PG 1/60 Perfect Strike Gundam|30250
+RE RE/100 Efreet Custom|4400
+SD Sangoku Soketsuden Xiahou Dun Tallgeese III|990
+OT Builders Parts HD-25 1/144 MS Spike 02|660
+DC Gundam Decal No.4 for MG 1/100 Gundam Ver.ONE YEAR WAR 0079|770
+DC Gundam Decal No.85 for HGUC 1/144 Sinanju|770
+DC Gundam Decal No.120 for Mobile Suit Gundam Side Story: The Blue Destiny General 1|770
+OT 30MM 1/144 bEXM-15 Portanova (Underwater Spec) [Blue Gray]|2090
+OT 30MM 1/144 Option Parts Set 1|770
+HG 1/300 Go-Saurer|6380
+OT Figure-rise Standard Kamen Rider Kuuga Mighty Form|3740
+OT Figure-rise Standard Super Saiyan 4 Gogeta|3520
+OT Figure-rise Standard Super Saiyan God SS Vegeta|2970
+OT Figure-rise Standard Super Saiyan Trunks|2970
+OT Figure-rise Standard Amplified Omegamon|4620
+OT Pokémon Plamo Collection 14 Select Series Zekrom|1100
+OT Pokémon Plamo Collection 45 Select Series Gengar|1210
+MG 1/35 Griffon (Flight Type)|5060
